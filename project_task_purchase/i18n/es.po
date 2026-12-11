@@ -4,10 +4,8 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: Odoo Server 15.0+e\n"
+"Project-Id-Version: Odoo Server 20.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-08-03 14:46+0000\n"
-"PO-Revision-Date: 2023-08-03 08:47-0600\n"
 "Last-Translator: Jesús Alan Ramos Rodríguez <alan.ramos@jarsa.com>\n"
 "Language-Team: \n"
 "Language: es\n"
@@ -15,7 +13,6 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Poedit 3.3.2\n"
 
 #. module: project_task_purchase
 #: model:res.groups,name:project_task_purchase.group_project_task_purchase
@@ -26,6 +23,28 @@ msgstr "Permitir crear órdenes de compra a partir de tareas"
 #: model_terms:ir.ui.view,arch_db:project_task_purchase.project_task_view_form
 msgid "Create Purchase Order"
 msgstr "Crear orden de compra"
+
+#. module: project_task_purchase
+#: model:ir.module.module,summary:base.module_project_task_purchase
+msgid "Create purchase orders from project tasks"
+msgstr "Crear órdenes de compra desde tareas de proyecto"
+
+#. module: project_task_purchase
+#: model:ir.model.fields,field_description:project_task_purchase.field_project_task__display_name
+#: model:ir.model.fields,field_description:project_task_purchase.field_purchase_order__display_name
+msgid "Display Name"
+msgstr "Nombre a mostrar"
+
+#. module: project_task_purchase
+#: model:ir.model.fields,field_description:project_task_purchase.field_project_task__id
+#: model:ir.model.fields,field_description:project_task_purchase.field_purchase_order__id
+msgid "ID"
+msgstr "ID"
+
+#. module: project_task_purchase
+#: model:ir.module.module,shortdesc:base.module_project_task_purchase
+msgid "Project Task Purchase"
+msgstr "Compras desde tareas de proyecto"
 
 #. module: project_task_purchase
 #: model:ir.model,name:project_task_purchase.model_purchase_order
@@ -40,7 +59,7 @@ msgstr "Recuento de órdenes de compra"
 #. module: project_task_purchase
 #: model:ir.model.fields,field_description:project_task_purchase.field_project_task__purchase_order_ids
 msgid "Purchase Orders"
-msgstr "Ordenes de Compra"
+msgstr "Órdenes de compra"
 
 #. module: project_task_purchase
 #: model_terms:ir.ui.view,arch_db:project_task_purchase.project_task_view_form
@@ -53,3 +72,17 @@ msgstr "Compras"
 #: model_terms:ir.ui.view,arch_db:project_task_purchase.purchase_order_view_form
 msgid "Task"
 msgstr "Tarea"
+
+#. module: project_task_purchase
+#: model:ir.model.fields,help:project_task_purchase.field_project_task__display_name
+msgid ""
+"Use these keywords in the title to set new tasks:\n"
+"\n"
+"            #tags Set tags on the task\n"
+"            @user Assign the task to a user\n"
+"            ! Set the task a medium priority\n"
+"            !! Set the task a high priority\n"
+"            !!! Set the task a urgent priority\n"
+"\n"
+"            Make sure to use the right format and order e.g. Improve the configuration screen #feature #v16 @Mitchell !"
+msgstr ""

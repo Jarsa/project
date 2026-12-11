@@ -5,6 +5,8 @@ from odoo.addons.base.tests.common import BaseCommon
 
 
 class TestProjectTaskPurchase(BaseCommon):
+    _test_user_groups = ("project.group_project_user", "purchase.group_purchase_user")
+
     @classmethod
     def setUpClass(cls):
         super().setUpClass()
