@@ -10,20 +10,15 @@
                     name="action_view_purchase_orders"
                     type="object"
                     class="oe_stat_button"
-                    icon="fa-credit-card"
+                    icon="credit_card"
                     groups="purchase.group_purchase_user"
                     invisible="not purchase_order_count"
                 >
-                    <div class="o_field_widget o_stat_info">
-                        <span class="o_stat_value">
-                            <field
-                            name="purchase_order_count"
-                            widget="statinfo"
-                            nolabel="1"
-                        />
-                            Purchases
-                        </span>
-                    </div>
+                    <field
+                        name="purchase_order_count"
+                        string="Purchases"
+                        widget="statinfo"
+                    />
                 </button>
             </xpath>
             <xpath expr="//field[@name='stage_id']" position="before">

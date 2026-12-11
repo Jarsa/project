@@ -11,7 +11,7 @@
                     string="Task"
                     type="object"
                     class="oe_stat_button"
-                    icon="fa-tasks"
+                    icon="task"
                     groups="project.group_project_user"
                     invisible="not task_id"
                 />
