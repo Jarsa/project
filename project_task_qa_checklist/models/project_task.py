@@ -88,8 +88,9 @@ class ProjectTask(models.Model):
             existing = task.qa_checklist_line_ids.template_id
             task_tags = task.tag_ids
             applicable = templates.filtered(
-                lambda tmpl, tags=task_tags: tmpl.always_applicable
-                or (tmpl.tag_ids & tags)
+                lambda tmpl, tags=task_tags: (
+                    tmpl.always_applicable or (tmpl.tag_ids & tags)
+                )
             )
             to_create = applicable - existing
             vals_list = [task._prepare_qa_checklist_line(t) for t in to_create]
