@@ -1,6 +1,8 @@
 # Copyright 2026 - Jarsa
 # License LGPL-3.0 or later (http://www.gnu.org/licenses/lgpl-3.0).
 
+from lxml import etree
+
 from odoo.tests.common import TransactionCase
 
 
@@ -128,3 +130,13 @@ class TestQaChecklist(TransactionCase):
             task.qa_checklist_line_ids.template_id,
             self.tmpl_general | self.tmpl_tagged,
         )
+
+    def test_task_kanban_card_progress_badge(self):
+        """The task card shows the QA progress once, inside its badge."""
+        arch = self.env["project.task"].get_view(
+            self.env.ref("project.view_task_kanban").id, "kanban"
+        )["arch"]
+        doc = etree.fromstring(arch)
+        progress = doc.xpath("//field[@name='qa_checklist_progress']")
+        self.assertEqual(len(progress), 1)
+        self.assertIn("badge", progress[0].getparent().get("class"))

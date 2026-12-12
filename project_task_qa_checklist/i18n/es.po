@@ -4,9 +4,8 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: Odoo Server 17.0\n"
+"Project-Id-Version: Odoo Server 20.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-22 22:58+0000\n"
 "Last-Translator: \n"
 "Language-Team: \n"
 "Language: es\n"
@@ -46,6 +45,11 @@ msgid "Complete with Failures"
 msgstr "Completo con fallos"
 
 #. module: project_task_qa_checklist
+#: model:ir.module.module,summary:base.module_project_task_qa_checklist
+msgid "Configurable acceptance-criteria checklist for tasks in QA stages"
+msgstr "Lista configurable de criterios de aceptación para tareas en etapas de QA"
+
+#. module: project_task_qa_checklist
 #: model:ir.model.fields,field_description:project_task_qa_checklist.field_project_task_qa_checklist_line__create_uid
 #: model:ir.model.fields,field_description:project_task_qa_checklist.field_project_task_qa_checklist_template__create_uid
 msgid "Created by"
@@ -63,8 +67,10 @@ msgid "Criterion Template"
 msgstr "Plantilla de criterio"
 
 #. module: project_task_qa_checklist
+#: model:ir.model.fields,field_description:project_task_qa_checklist.field_project_task__display_name
 #: model:ir.model.fields,field_description:project_task_qa_checklist.field_project_task_qa_checklist_line__display_name
 #: model:ir.model.fields,field_description:project_task_qa_checklist.field_project_task_qa_checklist_template__display_name
+#: model:ir.model.fields,field_description:project_task_qa_checklist.field_project_task_type__display_name
 msgid "Display Name"
 msgstr "Nombre mostrado"
 
@@ -98,8 +104,10 @@ msgid "Help Text"
 msgstr "Texto de ayuda"
 
 #. module: project_task_qa_checklist
+#: model:ir.model.fields,field_description:project_task_qa_checklist.field_project_task__id
 #: model:ir.model.fields,field_description:project_task_qa_checklist.field_project_task_qa_checklist_line__id
 #: model:ir.model.fields,field_description:project_task_qa_checklist.field_project_task_qa_checklist_template__id
+#: model:ir.model.fields,field_description:project_task_qa_checklist.field_project_task_type__id
 msgid "ID"
 msgstr "ID"
 
@@ -169,7 +177,6 @@ msgstr "Nombre"
 #. module: project_task_qa_checklist
 #. odoo-python
 #: code:addons/project_task_qa_checklist/models/project_task.py:0
-#, python-format
 msgid "No QA evidence loaded"
 msgstr "No se cargó evidencia de QA"
 
@@ -202,6 +209,11 @@ msgstr "Aprobado"
 #: model:ir.model.fields.selection,name:project_task_qa_checklist.selection__project_task_qa_checklist_line__state__pending
 msgid "Pending"
 msgstr "Pendiente"
+
+#. module: project_task_qa_checklist
+#: model:ir.module.module,shortdesc:base.module_project_task_qa_checklist
+msgid "Project Task QA Checklist"
+msgstr "Lista de verificación de QA para tareas"
 
 #. module: project_task_qa_checklist
 #: model_terms:ir.ui.view,arch_db:project_task_qa_checklist.view_task_kanban
@@ -264,7 +276,6 @@ msgstr "Estado del checklist de QA"
 #. odoo-python
 #: code:addons/project_task_qa_checklist/models/project_task.py:0
 #: model:mail.activity.type,name:project_task_qa_checklist.mail_activity_qa_checklist_review
-#, python-format
 msgid "Review QA checklist"
 msgstr "Revisar checklist de QA"
 
@@ -323,9 +334,23 @@ msgstr "El checklist de QA aún no está completo."
 #. module: project_task_qa_checklist
 #. odoo-python
 #: code:addons/project_task_qa_checklist/models/project_task.py:0
-#, python-format
 msgid "This task left a QA stage with:"
 msgstr "Esta tarea salió de una etapa de QA con:"
+
+#. module: project_task_qa_checklist
+#: model:ir.model.fields,help:project_task_qa_checklist.field_project_task__display_name
+msgid ""
+"Use these keywords in the title to set new tasks:\n"
+"\n"
+"            #tags Set tags on the task\n"
+"            @user Assign the task to a user\n"
+"            ! Set the task a medium priority\n"
+"            !! Set the task a high priority\n"
+"            !!! Set the task a urgent priority\n"
+"\n"
+"            Make sure to use the right format and order e.g. Improve the "
+"configuration screen #feature #v16 @Mitchell !"
+msgstr ""
 
 #. module: project_task_qa_checklist
 #: model:project.task.qa.checklist.template,name:project_task_qa_checklist.qa_checklist_template_demo_general
