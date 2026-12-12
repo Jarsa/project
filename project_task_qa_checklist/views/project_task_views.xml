@@ -20,7 +20,7 @@
                         type="object"
                         string="Generate/Update Checklist"
                         class="btn-secondary mb-2"
-                        icon="fa-refresh"
+                        icon="refresh"
                     />
                     <div
                         class="alert alert-warning"
@@ -72,14 +72,13 @@
     </record>
 
     <record id="view_task_kanban" model="ir.ui.view">
-        <field name="name">project.task.kanban.qa.checklist</field>
+        <field name="name">project.task.card.qa.checklist</field>
         <field name="model">project.task</field>
-        <field name="inherit_id" ref="project.view_task_kanban" />
+        <field name="inherit_id" ref="project.view_task_card" />
         <field name="arch" type="xml">
             <field name="tag_ids" position="before">
-                <field name="qa_checklist_progress" />
                 <span
-                    class="badge rounded-pill text-bg-secondary"
+                    class="badge rounded-pill text-bg-secondary align-self-start"
                     invisible="not qa_checklist_progress"
                     title="QA checklist progress"
                 >

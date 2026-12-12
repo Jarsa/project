@@ -1,0 +1,4 @@
+id,name,model_id,group_id/id,operation,domain
+access_qa_checklist_template_manager,qa.checklist.template.manager,project.task.qa.checklist.template,project.group_project_manager,crud,
+access_qa_checklist_template_user,qa.checklist.template.user,project.task.qa.checklist.template,project.group_project_user,r,
+access_qa_checklist_line_user,qa.checklist.line.user,project.task.qa.checklist.line,project.group_project_user,crud,
